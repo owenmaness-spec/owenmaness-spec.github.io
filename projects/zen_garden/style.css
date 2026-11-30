@@ -1,7 +1,8 @@
 /*
   ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
+  Your name: Owen Maness
+  Your design concept (one sentence): A nice yellow feel to make you
+  feel happy about school
 
   All of your CSS goes in this file.
 */
@@ -41,8 +42,11 @@ border: 2px black solid;
 
 }
 
-#branding a {display:flex;
-    justify-content:center;
-border: 2px black solid;
 
+#branding img { 
+    width: 75vw;
+    margin-left: 12.5vw;
+    padding: 0;
 }
+
+
