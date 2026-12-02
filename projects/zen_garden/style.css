@@ -1,17 +1,17 @@
 /*
   ITD110 Zen Garden Project
   Your name: Owen Maness
-  Your design concept (one sentence): A nice yellow feel to make you
-  feel happy about school
+  Your design concept (one sentence): A professional feel designed to make
+  the website look sleek and professional
 
   All of your CSS goes in this file.
 */
 
 header {
-background-color:lemonchiffon;
+background-color:grey;
 }
 body {
-    background-color: PapayaWhip;
+    background-color: white;
 margin:0;
 }
 
@@ -39,6 +39,7 @@ display:block;
 list-style:none; 
 margin:0px;
 padding: 10px 20px;
+background-color:#D3D3D3;
 
 }
  .menu {
@@ -56,19 +57,18 @@ border: 1px #D3D3D3 solid;
     width: 75vw;
     margin-left: 12.5vw;
     padding: 0;
-    background-color:lemonchiffon;
 }
 
 .hero-image {
-    width:100vw;
+    width:50vw;
     padding:0;
     margin:0vw;
-
+grid-column-start:1;
 }
 
 .hero-text {
-    text-align:center;
-
+    text-align:left;
+grid-column-start:2;
 }
 
 
@@ -85,3 +85,11 @@ background-color:#D3D3D3;
 
 ul {
     font-size:1.5vw;}
+
+    #hero {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        background-color:white;
+border: 3vw white solid;
+gap: 2vw;
+    }
