@@ -7,12 +7,27 @@
   All of your CSS goes in this file.
 */
 
-
+header {
+background-color:lemonchiffon;
+}
 body {
     background-color: PapayaWhip;
+margin:0;
 }
 
+#disclaimer{
+background-color:red;
+border: 1px red solid;
 
+
+}
+#skip-link {
+background-color:red;
+display:block;
+
+
+
+}
 .submenu {
     display: none;
 
@@ -24,9 +39,6 @@ body {
 list-style:none; 
 margin:0px;
 padding: 10px 20px;
-background-color: LemonChiffon;
-border: 2px black solid;
-
 
 }
  .menu {
@@ -35,10 +47,8 @@ list-style:none;
 justify-content:space-around;
 padding: 10px;
 padding-left: 0px;
-background-color: LemonChiffon;
-border: 2px black solid;
-
-
+background-color:#D3D3D3;
+border: 1px #D3D3D3 solid;
 }
 
 
@@ -46,10 +56,11 @@ border: 2px black solid;
     width: 75vw;
     margin-left: 12.5vw;
     padding: 0;
+    background-color:lemonchiffon;
 }
 
 .hero-image {
-    width:98.5vw;
+    width:100vw;
     padding:0;
     margin:0vw;
 
@@ -69,5 +80,8 @@ border: 2px black solid;
   list-style-type: none;
 position:absolute;
  padding: 0vw 0vw;
-background-color:Lemonchiffon;
+background-color:#D3D3D3;
 }
+
+ul {
+    font-size:1.5vw;}
