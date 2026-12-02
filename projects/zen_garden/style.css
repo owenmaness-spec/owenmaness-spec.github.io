@@ -30,7 +30,7 @@ display:block;
 }
 .submenu {
     display: none;
-
+font-size:115%;
 }
 
 
@@ -84,7 +84,7 @@ background-color:#D3D3D3;
 }
 
 ul {
-    font-size:1.5vw;}
+    font-size:115%;}
 
     #hero {
         display:grid;
@@ -92,4 +92,12 @@ ul {
         background-color:white;
 border: 3vw white solid;
 gap: 2vw;
+    }
+
+    p {
+        font-size: 125%;
+    }
+
+    h1 {
+font-size: 200%;
     }
