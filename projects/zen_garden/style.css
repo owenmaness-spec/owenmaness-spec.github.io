@@ -101,3 +101,26 @@ gap: 2vw;
     h1 {
 font-size: 200%;
     }
+
+    a {
+        color:black;
+    }
+
+    .card-list {
+display:grid;
+grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 1fr 1fr 1fr;
+gap: 1rem;
+width: 80vw;
+margin: 0;
+padding: 0;
+text-align: center;
+
+    }
+
+    .card img { 
+        width:100%;
+        aspect-ratio: 4/3;
+        object-fit:cover;
+    }
+
