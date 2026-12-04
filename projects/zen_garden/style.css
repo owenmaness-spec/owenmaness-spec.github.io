@@ -109,7 +109,7 @@ font-size: 200%;
     .card-list {
 display:grid;
 grid-template-columns: 1fr 1fr 1fr;
-grid-template-rows: 1fr 1fr 1fr;
+grid-template-rows: 1fr 1fr;
 gap: 1rem;
 width: 80vw;
 margin: 0 auto;
@@ -123,4 +123,15 @@ text-align: center;
         aspect-ratio: 4/3;
         object-fit:cover;
     }
+h2 {
+background-color:grey;
+text-align:center;
+}
+
+.more-link a{
+border: 1px white solid;
+
+}
+
+
 
