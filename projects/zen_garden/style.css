@@ -134,4 +134,27 @@ border: 1px white solid;
 }
 
 
+@media (max-width: 600px) {
+    #utility-nav ul,
+    #main-nav .menu {
+        flex-direction: column;
+        text-align: center;
+    }
 
+    .submenu {
+        position: static;
+    }
+
+    .card-list,
+    .quick-link-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+    }
+}
