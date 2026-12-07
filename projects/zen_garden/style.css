@@ -138,7 +138,48 @@ justify-content:space-evenly;
 list-style:none;
 }
 
+.quick-link-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;}
 
+.quick-link-list a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #D3D3D3;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+
+.quick-link-list img {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  gap:1rem;
+  padding: 0.35rem;
+  object-fit: contain;
+  background-color: white;
+  border-radius: 50%;
+}
+
+#site-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    "school district nav"
+    "social legal legal";
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+  background-color:#D3D3D3 ;
+  border-top: 4px solid white;
+  }
 
 /* mobile styles styles apply when screen is 50 rem or smaller */
 @media (max-width: 50rem) {
@@ -161,10 +202,6 @@ list-style:none;
         font-size: 1.7rem;
     }
 
-    #site-footer {
-        grid-template-columns: 1fr;
-    }
-
   
 /* lowk dropdown ugly on phone and dont work cause no cursor so i turned it off */
 .submenu,
@@ -174,7 +211,6 @@ list-style:none;
   }
  .event-list {
 display:block;
-
  }
 
 
