@@ -1,0 +1,161 @@
+/*
+  ITD110 Zen Garden Project
+  Your name: Owen Maness
+  Your design concept (one sentence): A professional feel designed to make
+  the website look sleek and professional
+
+  All of your CSS goes in this file.
+*/
+
+header {
+background-color:grey;
+}
+body {
+    background-color: white;
+margin:0;
+}
+
+#disclaimer{
+background-color:red;
+border: 1px red solid;
+
+
+}
+#skip-link {
+background-color:red;
+display:block;
+
+
+
+}
+.submenu {
+    display: none;
+font-size:115%;
+}
+
+
+#utility-nav ul { display:flex;
+ justify-content: space-evenly;
+list-style:none; 
+margin:0px;
+padding: 10px 20px;
+background-color:#D3D3D3;
+
+}
+ .menu {
+    display:flex;
+list-style:none;
+justify-content:space-around;
+padding: 10px;
+padding-left: 0px;
+background-color:#D3D3D3;
+border: 1px #D3D3D3 solid;
+}
+
+
+#branding img { 
+    width: 75vw;
+    margin-left: 12.5vw;
+    padding: 0;
+}
+
+.hero-image {
+    width:50vw;
+    padding:0;
+    margin:0vw;
+grid-column-start:1;
+}
+
+.hero-text {
+    text-align:left;
+grid-column-start:2;
+}
+
+
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+  display: block;
+  font-size:100%;
+  text-decoration: none;
+  list-style-type: none;
+position:absolute;
+ padding: 0vw 0vw;
+background-color:#D3D3D3;
+}
+
+ul {
+    font-size:115%;}
+
+    #hero {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        background-color:white;
+border: 3vw white solid;
+gap: 2vw;
+    }
+
+    p {
+        font-size: 125%;
+    }
+
+    h1 {
+font-size: 200%;
+    }
+
+    a {
+        color:black;
+    }
+
+    .card-list {
+display:grid;
+grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 1fr 1fr;
+gap: 1rem;
+width: 80vw;
+margin: 0 auto;
+padding: 0;
+text-align: center;
+
+    }
+
+    .card img { 
+        width:100%;
+        aspect-ratio: 4/3;
+        object-fit:cover;
+    }
+h2 {
+background-color:grey;
+text-align:center;
+}
+
+.more-link a{
+border: 1px white solid;
+
+}
+
+
+@media (max-width: 600px) {
+    #utility-nav ul,
+    #main-nav .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .submenu {
+        position: static;
+    }
+
+    .card-list,
+    .quick-link-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+    }
+}

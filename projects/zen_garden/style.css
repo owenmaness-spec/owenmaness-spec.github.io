@@ -134,6 +134,8 @@ border: 1px white solid;
 }
 
 
+
+/* mobile styles styles apply when screen is 600px or smaller */
 @media (max-width: 600px) {
     #utility-nav ul,
     #main-nav .menu {
@@ -158,3 +160,10 @@ border: 1px white solid;
         grid-template-columns: 1fr;
     }
 }
+  
+/* lowk dropdown ugly on phone and dont work cause no cursor so i turned it off */
+.submenu,
+  .menu-item:hover .submenu,
+  .menu-item:focus-within .submenu {
+    display: none;
+  }
