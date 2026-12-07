@@ -172,5 +172,10 @@ list-style:none;
   .menu-item:focus-within .submenu {
     display: none;
   }
+ .event-list {
+display:block;
+
+ }
+
 
   }
