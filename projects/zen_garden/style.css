@@ -30,7 +30,7 @@ display:block;
 }
 .submenu {
     display: none;
-font-size:115%;
+font-size:1.1rem;
 }
 
 
@@ -40,7 +40,7 @@ list-style:none;
 margin:0px;
 padding: 10px 20px;
 background-color:#D3D3D3;
-
+font-size: 1.1rem;
 }
  .menu {
     display:flex;
@@ -50,6 +50,7 @@ padding: 10px;
 padding-left: 0px;
 background-color:#D3D3D3;
 border: 1px #D3D3D3 solid;
+font-size: 1.1rem;
 }
 
 
@@ -82,9 +83,6 @@ position:absolute;
  padding: 0vw 0vw;
 background-color:#D3D3D3;
 }
-
-ul {
-    font-size:115%;}
 
     #hero {
         display:grid;
@@ -133,10 +131,17 @@ border: 1px white solid;
 
 }
 
+.event-list {
+font-size: 1.1rem;
+display:flex;
+justify-content:space-evenly;
+list-style:none;
+}
 
 
-/* mobile styles styles apply when screen is 600px or smaller */
-@media (max-width: 600px) {
+
+/* mobile styles styles apply when screen is 50 rem or smaller */
+@media (max-width: 50rem) {
     #utility-nav ul,
     #main-nav .menu {
         flex-direction: column;
@@ -159,11 +164,13 @@ border: 1px white solid;
     #site-footer {
         grid-template-columns: 1fr;
     }
-}
+
   
 /* lowk dropdown ugly on phone and dont work cause no cursor so i turned it off */
 .submenu,
   .menu-item:hover .submenu,
   .menu-item:focus-within .submenu {
     display: none;
+  }
+
   }
