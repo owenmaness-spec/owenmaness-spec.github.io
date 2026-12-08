@@ -5,7 +5,7 @@
   Design concept: A professional website using my favroite color purple, i think it makes it calming.
 */
 
-/* COLOR THEME */
+
 :root {
     --dark-purple: #28143F;
     --purple: #512878;
@@ -16,7 +16,6 @@
     --text: #30213D;
 }
 
-/* GENERAL STYLING */
 
 * {
     box-sizing: border-box;
@@ -29,7 +28,7 @@ body {
 }
 
 header {
-    background-color: var(--dark-purple);
+    background-color: var(--light-purple);
     color: white;
 }
 
@@ -57,7 +56,6 @@ a:hover {
     color: var(--medium-purple);
 }
 
-/* DISCLAIMER */
 
 #disclaimer {
     background-color: var(--light-purple);
@@ -72,7 +70,6 @@ a:hover {
     display: block;
 }
 
-/* NAVIGATION */
 
 .submenu {
     display: none;
@@ -130,7 +127,6 @@ a:hover {
     color: white;
 }
 
-/* BRANDING */
 
 #branding img {
     width: 75vw;
@@ -138,7 +134,6 @@ a:hover {
     padding: 0;
 }
 
-/* HERO SECTION */
 
 .hero-image {
     width: 50vw;
@@ -158,9 +153,7 @@ a:hover {
     background-color: var(--background);
     border: 3vw var(--background) solid;
     gap: 2vw;
-}
-
-/* CARDS */
+  }
 
 .card-list {
     display: grid;
@@ -176,7 +169,6 @@ a:hover {
 .card {
     background-color: white;
     border: 1px solid var(--light-purple);
-    border-radius: 12px;
     overflow: hidden;
     padding-bottom: 12px;
 }
@@ -190,10 +182,8 @@ a:hover {
 .more-link a {
     border: 1px var(--light-purple) solid;
     padding: 8px 12px;
-    border-radius: 6px;
 }
 
-/* EVENTS */
 
 .event-list {
     font-size: 1.1rem;
@@ -201,8 +191,6 @@ a:hover {
     justify-content: space-evenly;
     list-style: none;
 }
-
-/* QUICK LINKS */
 
 .quick-link-list {
     display: grid;
@@ -240,8 +228,6 @@ a:hover {
     background-color: white;
     border-radius: 50%;
 }
-
-/* FOOTER */
 
 #site-footer {
     display: grid;
@@ -335,8 +321,6 @@ a:hover {
 #copyright {
     font-weight: 700;
 }
-
-/* MOBILE STYLING */
 
 @media (max-width: 50rem) {
 
