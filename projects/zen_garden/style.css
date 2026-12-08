@@ -1,262 +1,345 @@
+
 /*
   ITD110 Zen Garden Project
   Your name: Owen Maness
-  Your design concept (one sentence): A professional feel designed to make
-  the website look sleek and professional
-
-  All of your CSS goes in this file.
+  Design concept: A professional website using my favroite color purple, i think it makes it calming.
 */
 
-header {
-background-color:grey;
+/* COLOR THEME */
+:root {
+    --dark-purple: #28143F;
+    --purple: #512878;
+    --medium-purple: #8054B5;
+    --light-purple: #DCC9F2;
+    --background: #F7F3FC;
+    --white: #FFFFFF;
+    --text: #30213D;
 }
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: white;
-margin:0;
+    background-color: var(--background);
+    color: var(--text);
+    margin: 0;
 }
 
-#disclaimer{
-background-color:red;
-border: 1px red solid;
-
-
+header {
+    background-color: var(--dark-purple);
+    color: white;
 }
+
+p {
+    font-size: 125%;
+}
+
+h1 {
+    font-size: 200%;
+    color: var(--dark-purple);
+}
+
+h2 {
+    background-color: var(--purple);
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+a {
+    color: var(--purple);
+}
+
+a:hover {
+    color: var(--medium-purple);
+}
+
+/* DISCLAIMER */
+
+#disclaimer {
+    background-color: var(--light-purple);
+    border: 1px var(--medium-purple) solid;
+    padding: 10px;
+    color: var(--dark-purple);
+}
+
 #skip-link {
-background-color:red;
-display:block;
-
-
-
+    background-color: var(--purple);
+    color: white;
+    display: block;
 }
+
+/* NAVIGATION */
+
 .submenu {
     display: none;
-font-size:1.1rem;
+    font-size: 1.1rem;
 }
 
-
-#utility-nav ul { display:flex;
- justify-content: space-evenly;
-list-style:none; 
-margin:0px;
-padding: 10px 20px;
-background-color:#D3D3D3;
-font-size: 1.1rem;
-}
- .menu {
-    display:flex;
-list-style:none;
-justify-content:space-around;
-padding: 10px;
-padding-left: 0px;
-background-color:#D3D3D3;
-border: 1px #D3D3D3 solid;
-font-size: 1.1rem;
+#utility-nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: 0;
+    padding: 10px 20px;
+    background-color: var(--purple);
+    font-size: 1.1rem;
 }
 
+#utility-nav a {
+    color: white;
+}
 
-#branding img { 
+.menu {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    padding: 10px;
+    padding-left: 0;
+    background-color: var(--dark-purple);
+    border: 1px var(--dark-purple) solid;
+    font-size: 1.1rem;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: var(--light-purple);
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+    text-decoration: none;
+    list-style-type: none;
+    position: absolute;
+    padding: 0;
+    background-color: var(--purple);
+    z-index: 10;
+}
+
+.submenu a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+}
+
+/* BRANDING */
+
+#branding img {
     width: 75vw;
     margin-left: 12.5vw;
     padding: 0;
 }
 
+/* HERO SECTION */
+
 .hero-image {
-    width:50vw;
-    padding:0;
-    margin:0vw;
-grid-column-start:1;
+    width: 50vw;
+    padding: 0;
+    margin: 0;
+    grid-column-start: 1;
 }
 
 .hero-text {
-    text-align:left;
-grid-column-start:2;
+    text-align: left;
+    grid-column-start: 2;
 }
 
-
-
-.menu-item:hover .submenu,
-.menu-item:focus-within .submenu {
-  display: block;
-  text-decoration: none;
-  list-style-type: none;
-position:absolute;
- padding: 0vw 0vw;
-background-color:#D3D3D3;
+#hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--background);
+    border: 3vw var(--background) solid;
+    gap: 2vw;
 }
 
-    #hero {
-        display:grid;
-        grid-template-columns: 1fr 1fr;
-        background-color:white;
-border: 3vw white solid;
-gap: 2vw;
-    }
+/* CARDS */
 
-    p {
-        font-size: 125%;
-    }
-
-    h1 {
-font-size: 200%;
-    }
-
-    a {
-        color:black;
-    }
-
-    .card-list {
-display:grid;
-grid-template-columns: 1fr 1fr 1fr;
-grid-template-rows: 1fr 1fr;
-gap: 1rem;
-width: 80vw;
-margin: 0 auto;
-padding: 0;
-text-align: center;
-
-    }
-
-    .card img { 
-        width:100%;
-        aspect-ratio: 4/3;
-        object-fit:cover;
-    }
-h2 {
-background-color:grey;
-text-align:center;
+.card-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+    width: 80vw;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
 }
 
-.more-link a{
-border: 1px white solid;
-
+.card {
+    background-color: white;
+    border: 1px solid var(--light-purple);
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 12px;
 }
+
+.card img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.more-link a {
+    border: 1px var(--light-purple) solid;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* EVENTS */
 
 .event-list {
-font-size: 1.1rem;
-display:flex;
-justify-content:space-evenly;
-list-style:none;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
 }
+
+/* QUICK LINKS */
 
 .quick-link-list {
-  display: grid;
-  gap: 0.6rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;}
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
 
 .quick-link-list a {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.5rem 0.75rem;
-  background-color: #D3D3D3;
-  font-weight: 600;
-  text-decoration: none;
-  border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    background-color: var(--light-purple);
+    color: var(--dark-purple);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 0.5rem;
 }
 
+.quick-link-list a:hover {
+    background-color: var(--medium-purple);
+    color: white;
+}
 
 .quick-link-list img {
-  box-sizing: border-box;
-  flex-shrink: 0;
-  width: 2.5rem;
-  height: 2.5rem;
-  gap:1rem;
-  padding: 0.35rem;
-  object-fit: contain;
-  background-color: white;
-  border-radius: 50%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    gap: 1rem;
+    padding: 0.35rem;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 50%;
 }
-#site-footer {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-areas:
-    "school district nav"
-    "social legal legal";
-  gap: 2rem;
-  background-color: grey;
-  border-top: 4px solid white;
-margin:1vw;
 
+/* FOOTER */
+
+#site-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "school district nav"
+        "social legal legal";
+    gap: 2rem;
+    background-color: var(--dark-purple);
+    border-top: 4px solid var(--medium-purple);
+    margin: 1vw;
+    padding: 2rem;
+    color: white;
 }
 
 #school-contact {
-  grid-area: school;
+    grid-area: school;
 }
 
 #district-contact {
-  grid-area: district;
+    grid-area: district;
 }
 
 #footer-nav {
-  grid-area: nav;
+    grid-area: nav;
 }
 
 #social {
-  grid-area: social;
+    grid-area: social;
 }
 
 #legal {
-  grid-area: legal;
+    grid-area: legal;
 }
 
 #site-footer h2 {
-  font-size: 1.9rem;
-  color: white;
+    font-size: 1.9rem;
+    color: white;
+    background-color: var(--purple);
 }
 
-
 #site-footer address {
-  font-style: normal;
+    font-style: normal;
+}
+
+#site-footer a {
+    color: var(--light-purple);
+}
+
+#site-footer a:hover {
+    color: white;
 }
 
 #district-contact > a {
-  display: inline-block;
-  margin-bottom: 0.75rem;
-  padding: 0.5rem 0.75rem;
-  background-color: white;
-  border-radius: 0.5rem;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background-color: white;
+    border-radius: 0.5rem;
+    color: var(--dark-purple);
 }
 
 #district-contact img {
-  display: block;
-  width: 10rem;
+    display: block;
+    width: 10rem;
 }
 
 #footer-nav ul {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
-
 #social img {
-  display: block;
-  width: auto;
+    display: block;
+    width: auto;
 }
 
 #legal {
-  font-size: 0.9rem;
-
+    font-size: 0.9rem;
 }
 
 #legal p {
-  max-width: 45rem;
-  margin-bottom: 0.75rem;
+    max-width: 45rem;
+    margin-bottom: 0.75rem;
 }
 
 #copyright {
-  font-weight: 700;
-
+    font-weight: 700;
 }
 
+/* MOBILE STYLING */
 
-/* mobile styles styles apply when screen is 50 rem or smaller */
 @media (max-width: 50rem) {
+
     #utility-nav ul,
     #main-nav .menu {
         flex-direction: column;
@@ -276,34 +359,32 @@ margin:1vw;
         font-size: 1.7rem;
     }
 
-  
-/* lowk dropdown ugly on phone and dont work cause no cursor so i turned it off */
-.submenu,
-  .menu-item:hover .submenu,
-  .menu-item:focus-within .submenu {
-    display: none;
-  }
- .event-list {
-display:block;
- }
+    /* Dropdown disabled on mobile */
 
- #site-footer {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-      "school"
-      "district"
-      "nav"
-      "social"
-      "legal";
-    padding: 1.5rem 1rem;
-  }
-#social img {
-width:30vw;
+    .submenu,
+    .menu-item:hover .submenu,
+    .menu-item:focus-within .submenu {
+        display: none;
+    }
 
+    .event-list {
+        display: block;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "school"
+            "district"
+            "nav"
+            "social"
+            "legal";
+        padding: 1.5rem 1rem;
+    }
+
+    #social img {
+        width: 30vw;
+    }
 }
-
-
-  }
-
 
 
