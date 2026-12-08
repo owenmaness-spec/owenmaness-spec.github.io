@@ -171,15 +171,33 @@ list-style:none;
 
 #site-footer {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
   grid-template-areas:
-    "school district nav"
+    "school district nav"  
     "social legal legal";
   gap: 2rem;
   padding: 2rem 1.5rem;
   background-color:#D3D3D3 ;
   border-top: 4px solid white;
   }
+
+  #school-contact {
+grid-area: school;
+  }
+
+  #district-contact {
+grid-area: district; 
+  }
+#footer-nav {
+grid-area: nav;
+}
+#social {
+grid-area: social;
+}
+#legal {
+grid-area: legal;
+}
+
+
 
 /* mobile styles styles apply when screen is 50 rem or smaller */
 @media (max-width: 50rem) {
